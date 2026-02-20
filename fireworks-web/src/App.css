@@ -1,0 +1,359 @@
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #fdfcff;
+}
+
+.app-header {
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(14px);
+  background: linear-gradient(to bottom, rgba(4, 0, 19, 0.9), rgba(4, 0, 19, 0.25));
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  background: radial-gradient(circle at 0 0, rgba(255, 255, 255, 0.16), transparent 50%);
+}
+
+.brand-mark {
+  font-size: 1.4rem;
+}
+
+.brand-text {
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.app-main {
+  flex: 1;
+  padding: 1.5rem;
+  max-width: 960px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.app-footer {
+  padding: 0.9rem 1.5rem 1.4rem;
+  font-size: 0.85rem;
+  color: rgba(238, 234, 255, 0.7);
+  text-align: center;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.hero-card {
+  padding: 1.8rem 1.6rem;
+  border-radius: 1.4rem;
+  background: radial-gradient(circle at 10% 0, rgba(255, 253, 208, 0.15), transparent 55%),
+    radial-gradient(circle at 90% 0, rgba(255, 182, 193, 0.18), transparent 55%),
+    linear-gradient(135deg, rgba(35, 14, 84, 0.9), rgba(11, 9, 41, 0.9));
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+}
+
+.hero-card h1 {
+  margin: 0 0 0.6rem;
+  font-size: 1.9rem;
+}
+
+.hero-subtitle {
+  margin: 0;
+  font-size: 0.95rem;
+  color: rgba(244, 240, 255, 0.85);
+}
+
+.card {
+  background: rgba(8, 5, 25, 0.92);
+  border-radius: 1.4rem;
+  padding: 1.6rem 1.4rem 1.8rem;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.form-card h2 {
+  font-size: 1.1rem;
+  margin: 1.1rem 0 0.45rem;
+}
+
+.section-hint {
+  margin: 0 0 0.4rem;
+  font-size: 0.85rem;
+  color: rgba(229, 223, 255, 0.8);
+}
+
+.text-input {
+  width: 100%;
+  border-radius: 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(12, 10, 35, 0.95);
+  padding: 0.7rem 0.9rem;
+  color: #fdfcff;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.text-input:focus {
+  border-color: rgba(255, 210, 130, 0.9);
+  box-shadow: 0 0 0 1px rgba(255, 210, 130, 0.6);
+}
+
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-top: 0.4rem;
+}
+
+.theme-card {
+  padding: 0.85rem 0.9rem;
+  border-radius: 1rem;
+  background: radial-gradient(circle at top left, rgba(255, 255, 255, 0.04), transparent 55%),
+    rgba(12, 10, 35, 0.9);
+  color: inherit;
+  border: 1px solid transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+}
+
+.theme-card--active {
+  border-color: rgba(255, 210, 130, 0.9);
+  box-shadow: 0 0 0 1px rgba(255, 210, 130, 0.6);
+  background: linear-gradient(135deg, rgba(255, 210, 130, 0.16), rgba(12, 10, 35, 0.95));
+}
+
+.theme-label {
+  font-weight: 600;
+}
+
+.theme-desc {
+  font-size: 0.8rem;
+  color: rgba(226, 220, 255, 0.84);
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 0.4rem;
+}
+
+.chip {
+  padding-inline: 1rem;
+  padding-block: 0.42rem;
+  border-radius: 999px;
+  background: rgba(42, 37, 92, 0.96);
+  font-size: 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: rgba(245, 241, 255, 0.96);
+}
+
+.chip--active {
+  background: linear-gradient(135deg, #ffc857, #ff7eb3);
+  color: #1c1226;
+}
+
+.message-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-top: 0.4rem;
+}
+
+.message-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.5rem 0.7rem;
+  border-radius: 0.8rem;
+  background: rgba(18, 15, 45, 0.9);
+  font-size: 0.9rem;
+}
+
+.message-input-row {
+  display: flex;
+  flex-direction: row;
+  gap: 0.6rem;
+  margin-top: 0.7rem;
+}
+
+.pill-button {
+  background: linear-gradient(135deg, #ffc857, #ff7eb3);
+  color: #1c1226;
+  white-space: nowrap;
+}
+
+.pill-button--danger {
+  background: linear-gradient(135deg, #ff6b81, #ff9f9f);
+  color: #2b0b16;
+}
+
+.primary-button {
+  background: linear-gradient(135deg, #ffc857, #ff7eb3);
+  color: #1b1026;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.55);
+}
+
+.secondary-button {
+  background: rgba(22, 18, 53, 0.95);
+  color: rgba(244, 238, 255, 0.9);
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.actions-row {
+  margin-top: 1.3rem;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.share-box {
+  margin-top: 1.1rem;
+  padding-top: 0.9rem;
+  border-top: 1px dashed rgba(255, 255, 255, 0.16);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.share-title {
+  font-size: 0.9rem;
+  color: rgba(232, 227, 255, 0.8);
+}
+
+.share-input {
+  font-size: 0.8rem;
+}
+
+.show-page {
+  position: relative;
+  border-radius: 1.5rem;
+  padding: 1.2rem 1.2rem 1.5rem;
+  background: radial-gradient(circle at 50% 0, rgba(149, 114, 252, 0.6), transparent 55%),
+    radial-gradient(circle at 0 100%, rgba(255, 131, 131, 0.35), transparent 55%),
+    radial-gradient(circle at 100% 100%, rgba(246, 198, 115, 0.32), transparent 55%),
+    rgba(3, 0, 15, 0.98);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.75);
+}
+
+.theme-red-gold {
+  background: radial-gradient(circle at 50% 0, rgba(255, 204, 128, 0.7), transparent 55%),
+    radial-gradient(circle at 0 100%, rgba(255, 102, 102, 0.4), transparent 55%),
+    radial-gradient(circle at 100% 100%, rgba(255, 219, 153, 0.4), transparent 55%),
+    rgba(20, 0, 0, 0.96);
+}
+
+.theme-star-blue {
+  background: radial-gradient(circle at 50% 0, rgba(152, 198, 255, 0.7), transparent 55%),
+    radial-gradient(circle at 0 100%, rgba(94, 122, 255, 0.45), transparent 55%),
+    radial-gradient(circle at 100% 100%, rgba(159, 69, 255, 0.35), transparent 55%),
+    rgba(2, 0, 25, 0.98);
+}
+
+.theme-candy-pink {
+  background: radial-gradient(circle at 50% 0, rgba(255, 204, 229, 0.7), transparent 55%),
+    radial-gradient(circle at 0 100%, rgba(255, 149, 193, 0.45), transparent 55%),
+    radial-gradient(circle at 100% 100%, rgba(255, 255, 189, 0.35), transparent 55%),
+    rgba(24, 0, 24, 0.98);
+}
+
+.show-overlay {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.show-title {
+  margin: 0;
+  font-size: 1.6rem;
+  text-shadow: 0 0 12px rgba(0, 0, 0, 0.6);
+}
+
+.show-subtitle {
+  margin: 0.2rem 0 0.8rem;
+  font-size: 0.9rem;
+  color: rgba(244, 240, 255, 0.85);
+}
+
+.show-canvas-wrapper {
+  position: relative;
+  border-radius: 1.3rem;
+  overflow: hidden;
+  margin-top: 0.6rem;
+  height: min(420px, 55vh);
+  background: radial-gradient(circle at 50% 0, #1a2650, #050417 60%);
+  box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.8);
+}
+
+.fireworks-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.message-banner {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 0.65rem 1rem;
+  background: linear-gradient(to top, rgba(3, 0, 8, 0.92), transparent);
+  text-align: center;
+  font-size: 0.95rem;
+  color: rgba(255, 246, 226, 0.96);
+}
+
+.show-controls {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.big {
+  min-width: 9rem;
+  padding-block: 0.9rem;
+}
+
+.small-link {
+  font-size: 0.8rem;
+  padding-block: 0.4rem;
+  padding-inline: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .app-main {
+    padding-inline: 1rem;
+  }
+
+  .hero-card {
+    padding-inline: 1.2rem;
+  }
+
+  .message-input-row {
+    flex-direction: column;
+  }
+
+  .actions-row {
+    justify-content: center;
+  }
+}
+
