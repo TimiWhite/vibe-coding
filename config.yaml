@@ -1,0 +1,21 @@
+model_list:
+  - model_name: claude-sonnet-4-6
+    litellm_params:
+      model: gpt-3.5-turbo
+      api_key: your_api_key_here
+      base_url: https://api.zhipuai.com/v4/chat/completions
+      custom_llm_provider: zhipuai
+
+  - model_name: Default
+    litellm_params:
+      model: gpt-3.5-turbo
+      api_key: your_api_key_here
+      base_url: https://api.zhipuai.com/v4/chat/completions
+      custom_llm_provider: zhipuai
+
+  - model_name: glm-4.7
+    litellm_params:
+      model: gpt-3.5-turbo
+      api_key: your_api_key_here
+      base_url: https://api.zhipuai.com/v4/chat/completions
+      custom_llm_provider: zhipuai
